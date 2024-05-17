@@ -61,15 +61,15 @@ ___________________________________________________
 ___________________________________________________
 ## For Final Submission:
 NATHAN:
-- Project Configurability and Field Deploying Plan (Discussed or shown) [For Python and Zephyr]
+- Project Configurability and Field Deploying Plan (Discussed or shown) **[For Python and Zephyr]**
 
 MATT:
 - Localization
 
-- Project Configurability and Field Deploying Plan (Discussed or shown) [For ROS]
+- Project Configurability and Field Deploying Plan (Discussed or shown) **[For ROS]**
 
 CONNOR:
  - Poster
 
 IVAN:
-- Project Configurability and Field Deploying Plan (Discussed or shown) [For M5]
+- Project Configurability and Field Deploying Plan (Discussed or shown) **[For M5]**
