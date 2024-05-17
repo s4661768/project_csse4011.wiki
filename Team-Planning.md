@@ -57,3 +57,15 @@ ___________________________________________________
 	- Project Sys Overview
 	- System Int
 	- KPIs
+
+___________________________________________________
+## For Final Submission:
+- Nathan:
+	- Project Configurability and Field Deploying Plan (Discussed or shown) [For Python and Zephyr]
+- Matt:
+	- Localization
+        - Project Configurability and Field Deploying Plan (Discussed or shown)[For ROS]
+- Connor:
+        - Poster
+- Ivan:
+        - Project Configurability and Field Deploying Plan (Discussed or shown) [For M5]
