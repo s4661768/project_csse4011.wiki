@@ -15,9 +15,10 @@ Both of these method makes it easy for someone to add or remove features from th
 
 ## Field Deployment
 For the field deployment of the Python code I took several measures. 
-There are two ways to run the code. You can start the program by running the main.py file in an IDE. You can also use my guide on creating a .bat file the run the program that way.
 
-The first is that I added functionality so that the user can define the COM Port and the baud rate for the DK Board connection. This functionality wasn't necessary during development as it the system was only tested on one computer but for field deployment it is necessary that the system allows the COM Port to be defined 
+The first is that I added functionality so that the user can define the COM Port and the baud rate for the DK Board connection. This functionality wasn't necessary during development as it the system was only tested on one computer but for field deployment it is necessary that the system allows the COM Port to be defined. 
+
+Secondly there are two ways to run the code. You can start the program by running the main.py file in an IDE. You can also use my guide on creating a .bat file the run the program that way.
 # NRF DK and Thing52 Boards
 ## Configurability
 ## Field Deployment
