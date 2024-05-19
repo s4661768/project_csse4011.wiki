@@ -19,9 +19,11 @@ For the field deployment of the Python code I took several measures.
 The first is that I added functionality so that the user can define the COM Port and the baud rate for the DK Board connection. This functionality wasn't necessary during development as it the system was only tested on one computer but for field deployment it is necessary that the system allows the COM Port to be defined. 
 
 Secondly there are two ways to run the code. You can start the program by running the main.py file in an IDE. You can also use my guide on creating a .bat file the run the program that way. This guide is found in the readme file in the GUI directory of the repository.
-# NRF DK and Thing52 Boards
+# NRF DK and Thingy:52 Boards
 ## Configurability
+
 ## Field Deployment
+
 
 # Turtle Bot ROS
 ## Configurability
