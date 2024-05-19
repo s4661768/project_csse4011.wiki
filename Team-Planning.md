@@ -1,7 +1,7 @@
 MATT:
 - ROS
 
-IVAN:
+EVAN:
 - M5 Core
 - ROS
 
@@ -71,5 +71,5 @@ MATT:
 CONNOR:
  - Poster
 
-IVAN:
+EVAN:
 - Project Configurability and Field Deploying Plan (Discussed or shown) **[For M5]**
