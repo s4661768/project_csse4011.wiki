@@ -13,6 +13,8 @@ The Bluetooth communication protocol builds on the iBeacon Protocol and only the
 
 4 -> right
 
+5 -> home
+
 The second byte of the Major and both bytes of the Minor will be set to 0xFF.
 
 <img src="https://github.com/s4661768/project_csse4011/assets/142230142/093a6a30-4607-47fb-8ded-13c256a48a16" alt="Message Protocol Diagram for Bluetooth" width="600">
