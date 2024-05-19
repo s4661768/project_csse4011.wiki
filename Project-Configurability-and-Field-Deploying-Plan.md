@@ -22,7 +22,6 @@ Secondly there are two ways to run the code. You can start the program by runnin
 
 # NRF DK and Thingy:52 Boards
 ## Configurability
-## Project Configurability
 ### Modular Firmware Design
 Our project firmware on the Thingy:52 and nRF DK board is structured into several independent modules to enhance flexibility and ease of updating. These modules include:
 - **Gesture Detection Module**: Utilizes the accelerometer sensor on the Thingy:52 to detect specific gestures for control commands.
