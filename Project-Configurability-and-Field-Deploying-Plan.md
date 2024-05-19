@@ -29,4 +29,15 @@ Secondly there are two ways to run the code. You can start the program by runnin
 
 # M5 Core
 ## Configurability
+- The provided Arduino sketch demonstrates a high level of configurability, making it adaptable to various scenarios and environments. One of the primary aspects of its configurability is the use of configurable parameters for WiFi and MQTT connections. The SSID, password, MQTT server address, and topic are all defined as constants at the beginning of the sketch. This allows for easy modification without diving deep into the code, enabling quick adaptation to different network environments or MQTT brokers.
+
+- Additionally, the mapping functions (mapFloat and mapValueToPixel) offer flexibility in converting sensor values to screen coordinates. This can be particularly useful when dealing with different grid sizes or sensor ranges. The sketch also includes a callback function that processes incoming MQTT messages, where the deserialization of JSON payloads allows for handling complex data structures. This function can be easily modified to accommodate additional parameters or different data formats as needed.
+
+- The grid dimensions and cell sizes are also configurable through the constants defined at the top of the sketch, such as gridWidth, gridHeight, gridSize, and gridCellSize. This allows the user to adjust the visual representation on the display according to specific requirements. The use of predefined functions to handle WiFi setup, MQTT reconnection, and grid drawing encapsulates functionality, making the code more modular and easier to extend or modify.
+
 ## Field Deployment
+- Deploying this Arduino sketch in the field involves several steps to ensure reliable operation and effective data visualization. First, it's essential to prepare the hardware, which includes the M5Core2 device and ensuring it has a stable power supply, such as a fully charged battery or a continuous power source if used in a stationary setup. For this project it should be the latter.
+
+- Before deploying the device, it is advisable to conduct a series of tests to ensure that the MQTT connection is stable and that messages are being correctly sent and received. This includes testing the reconnection logic to handle potential network disruptions gracefully. Monitoring tools or debug output via Serial can be used during this phase to diagnose any connectivity issues.
+
+- Once deployed, the device should be installed in a location where it can consistently receive the WiFi signal and is within the range of any sensors it may be interacting with. Regular maintenance checks should be scheduled to ensure that the device remains operational, including checking the battery life if it's not connected to a continuous power source. It is also beneficial to periodically update the firmware to incorporate any improvements or bug fixes.
