@@ -69,7 +69,8 @@ MATT:
 - Project Configurability and Field Deploying Plan (Discussed or shown) **[For ROS]**
 
 CONNOR:
- - Poster
+- Poster
+- Project Configurability and Field Deploying Plan (Discussed or shown) ** [For Nordic/Zephyr]**
 
 EVAN:
 - Project Configurability and Field Deploying Plan (Discussed or shown) **[For M5]**
