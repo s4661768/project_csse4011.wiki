@@ -3,7 +3,7 @@ MATT:
 
 IVAN:
 - M5 Core
-- ROS with Matt (nvm not needed lol)
+- ROS
 
 CONNOR:
 - Kinect Interfacing
